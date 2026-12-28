@@ -1,0 +1,9 @@
+{
+  "language": "ru",
+  "theme": "dark",
+  "decimals": 12,
+  "sound": true,
+  "history": true,
+  "autoclear": true,
+  "thousands": false
+}
